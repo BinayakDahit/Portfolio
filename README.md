@@ -63,6 +63,12 @@ The home page also includes Projects, Skills, Education, and Contact sections. T
 - Keyboard-friendly navigation, visible focus styles, a skip-to-content link, and descriptive profile-photo alternative text
 - Shared layout and reusable TypeScript components
 
+## Featured project
+
+**SanoBazar** is a clothing and accessories storefront. It includes product category browsing, catalog search and filtering, and a shopping cart with quantity controls. Its source project is built with React, JavaScript, Vite, Tailwind CSS, and React Router.
+
+[View the SanoBazar source code on GitHub](https://github.com/BinayakDahit/SanoBazar)
+
 ## Update your information
 
 Edit these files to change the portfolio content:
@@ -73,7 +79,7 @@ Edit these files to change the portfolio content:
 - `src/data/education.ts` - education entries
 - `src/assets/profile-photo.png` - profile photo used on the home page
 
-Project descriptions should be updated in `src/data/projects.ts` when details are available. The current SanoBazar description is a placeholder because project details have not been provided.
+Project descriptions and technology tags are stored in `src/data/projects.ts`.
 
 ## Project structure
 

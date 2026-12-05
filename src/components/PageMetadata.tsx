@@ -46,7 +46,7 @@ function PageMetadata() {
     const metadata = project
       ? {
           title: `${project.name} | ${profile.name}`,
-          description: `${project.name} project details by ${profile.name}.`,
+          description: project.description,
         }
       : (pageMetadata[pathname] ?? {
           title: `Page not found | ${profile.name}`,

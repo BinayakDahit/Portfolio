@@ -13,6 +13,16 @@ function ProjectCard({ project }: ProjectCardProps) {
         {project.name}
       </h3>
       <p className="mt-3 leading-7 text-muted">{project.description}</p>
+      <ul className="mt-5 flex flex-wrap gap-2" aria-label="Technologies used">
+        {project.technologies.map((technology) => (
+          <li
+            key={technology}
+            className="rounded-full border border-line px-3 py-1 text-xs font-medium text-muted"
+          >
+            {technology}
+          </li>
+        ))}
+      </ul>
       <Link
         to={`/projects/${project.id}`}
         className="mt-6 inline-flex rounded-sm text-sm font-semibold text-accent hover:text-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
@@ -23,6 +33,15 @@ function ProjectCard({ project }: ProjectCardProps) {
           →
         </span>
       </Link>
+      <a
+        href={project.repositoryUrl}
+        target="_blank"
+        rel="noreferrer"
+        className="mt-3 inline-flex rounded-sm text-sm font-medium text-muted transition hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+      >
+        View source on GitHub
+        <span className="sr-only"> (opens in a new tab)</span>
+      </a>
     </article>
   )
 }

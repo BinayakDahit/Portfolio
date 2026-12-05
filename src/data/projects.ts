@@ -2,12 +2,17 @@ export interface Project {
   id: string
   name: string
   description: string
+  technologies: string[]
+  repositoryUrl: string
 }
 
 export const projects: Project[] = [
   {
     id: 'sanobazar',
     name: 'SanoBazar',
-    description: 'Project details have not been provided yet.',
+    description:
+      'A clothing and accessories storefront where users can browse product categories, search and filter the catalog, and manage item quantities in a shopping cart.',
+    technologies: ['React', 'JavaScript', 'Vite', 'Tailwind CSS', 'React Router'],
+    repositoryUrl: 'https://github.com/BinayakDahit/SanoBazar',
   },
 ]
