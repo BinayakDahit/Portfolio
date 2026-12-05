@@ -1,13 +1,23 @@
-export interface Skill {
-  name: string
+export interface SkillGroup {
+  category: string
+  items: string[]
 }
 
-export const skills: Skill[] = [
-  { name: 'HTML' },
-  { name: 'CSS' },
-  { name: 'JavaScript' },
-  { name: 'TypeScript' },
-  { name: 'C' },
-  { name: 'C++' },
-  { name: 'ReactJS' },
+export const skillGroups: SkillGroup[] = [
+  {
+    category: 'Languages',
+    items: ['C', 'C++', 'JavaScript', 'TypeScript'],
+  },
+  {
+    category: 'Web basics',
+    items: ['HTML', 'CSS'],
+  },
+  {
+    category: 'Frontend',
+    items: ['ReactJS', 'Tailwind CSS', 'React Router'],
+  },
+  {
+    category: 'Tools',
+    items: ['Vite', 'Git', 'GitHub', 'Vercel'],
+  },
 ]

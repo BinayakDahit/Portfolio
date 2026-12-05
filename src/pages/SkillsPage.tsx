@@ -1,24 +1,16 @@
 import PageHeading from '../components/PageHeading'
-import { skills } from '../data/skills'
+import SkillGroups from '../components/SkillGroups'
+import { skillGroups } from '../data/skills'
 
 function SkillsPage() {
   return (
     <section className="mx-auto max-w-6xl px-6 py-20">
       <PageHeading
-        eyebrow="Skills"
-        title="What I’m learning and using"
-        description="Technologies and tools I have listed as skills."
+        eyebrow="Skills & Tools"
+        title="The technologies I’m learning and using"
+        description="I have a foundation in HTML and CSS and am learning JavaScript, TypeScript, and React through hands-on projects."
       />
-      <ul className="flex flex-wrap gap-3">
-        {skills.map((skill) => (
-          <li
-            key={skill.name}
-            className="rounded-full border border-line bg-surface px-5 py-3 font-medium text-foreground transition hover:border-accent hover:text-accent"
-          >
-            {skill.name}
-          </li>
-        ))}
-      </ul>
+      <SkillGroups groups={skillGroups} />
     </section>
   )
 }

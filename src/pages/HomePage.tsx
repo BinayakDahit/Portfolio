@@ -2,10 +2,11 @@ import { Link } from 'react-router-dom'
 import profilePhoto from '../assets/profile-photo.png'
 import ContactForm from '../components/ContactForm'
 import ProjectCard from '../components/ProjectCard'
+import SkillGroups from '../components/SkillGroups'
 import { education } from '../data/education'
 import { profile } from '../data/profile'
 import { projects } from '../data/projects'
-import { skills } from '../data/skills'
+import { skillGroups } from '../data/skills'
 
 function HomePage() {
   return (
@@ -89,21 +90,18 @@ function HomePage() {
       >
         <div className="mx-auto max-w-6xl px-6">
           <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-            Skills and tools
+            Skills &amp; Tools
           </p>
           <h2 className="mt-3 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-            What I’m learning and using.
+            The technologies I’m learning and using.
           </h2>
-          <ul className="mt-8 flex flex-wrap gap-3">
-            {skills.map((skill) => (
-              <li
-                key={skill.name}
-                className="rounded-full border border-line bg-surface px-5 py-3 font-medium text-foreground transition hover:border-accent hover:text-accent"
-              >
-                {skill.name}
-              </li>
-            ))}
-          </ul>
+          <p className="mt-4 max-w-3xl leading-7 text-muted">
+            I have a foundation in HTML and CSS and am learning JavaScript,
+            TypeScript, and React through hands-on projects.
+          </p>
+          <div className="mt-8">
+            <SkillGroups groups={skillGroups} />
+          </div>
         </div>
       </section>
 
