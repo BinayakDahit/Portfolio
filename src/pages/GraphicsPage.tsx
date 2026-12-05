@@ -6,7 +6,7 @@ function GraphicsPage() {
     <section className="mx-auto max-w-6xl px-6 py-20">
       <PageHeading
         eyebrow="Graphic Design"
-        title="Selected design work"
+        title="Designs I&apos;ve made"
         description="A collection of logo designs, a thumbnail, social media posts, and a business card mockup."
       />
       <div className="space-y-14">
