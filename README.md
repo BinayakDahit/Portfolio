@@ -4,11 +4,15 @@ A responsive personal portfolio website for Binayak Dahit, a junior developer an
 
 ## Run the website
 
-The local development link is:
+The live portfolio is available at:
+
+**https://portfolio-gamma-two-dc21y9csdy.vercel.app**
+
+To work on the project locally, use the development link:
 
 **http://localhost:5173**
 
-This is a local-only link. It works while the Vite development server is running on your computer; it is not a public website link. This project has not been deployed yet.
+This local link works while the Vite development server is running on your computer.
 
 ### Requirements
 
@@ -114,7 +118,7 @@ Use the local URL printed by Vite to open the preview.
 
 GitHub source code: <https://github.com/BinayakDahit/Portfolio>
 
-There is no public deployment URL yet. After deploying the project, replace the local run link near the top of this README with the deployed website URL.
+The production site is deployed on Vercel: <https://portfolio-gamma-two-dc21y9csdy.vercel.app>
 
 ## License
 
