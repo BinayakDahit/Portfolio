@@ -88,6 +88,12 @@ export const graphicCategories: GraphicCategory[] = [
         alt: 'Constitution Day greeting design for The Exam Guru',
         aspectRatio: 'square',
       },
+      {
+        title: 'BCA Entrance Congratulations',
+        image: '/graphics/bca-entrance-congratulations.jpeg',
+        alt: 'NCMIT congratulatory post for BCA entrance students with admission information',
+        aspectRatio: 'square',
+      },
     ],
   },
   {
