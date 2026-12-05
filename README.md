@@ -109,3 +109,9 @@ Use the local URL printed by Vite to open the preview.
 GitHub source code: <https://github.com/BinayakDahit/Portfolio>
 
 There is no public deployment URL yet. After deploying the project, replace the local run link near the top of this README with the deployed website URL.
+
+## License
+
+The project code and documentation are licensed under the MIT License. See [LICENSE](./LICENSE) for the full text.
+
+The profile photo and other personal images are not covered by the MIT License and are not licensed for reuse.
