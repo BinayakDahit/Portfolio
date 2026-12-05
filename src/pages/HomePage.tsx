@@ -121,16 +121,17 @@ function HomePage() {
           <ol className="mt-8 space-y-5">
             {education.map((item) => (
               <li
-                key={`${item.degree}-${item.year}`}
+                key={item.degree}
                 className="rounded-2xl border border-line bg-surface p-7"
               >
-                <p className="text-sm font-semibold text-accent">{item.year}</p>
+                <p className="text-sm font-semibold text-accent">{item.status}</p>
                 <h3 className="mt-2 text-xl font-semibold text-foreground">
                   {item.degree}
                 </h3>
-                <p className="mt-2 leading-7 text-muted">
-                  {item.institution}
-                </p>
+                <p className="mt-2 leading-7 text-muted">{item.institution}</p>
+                <p className="mt-1 text-sm text-muted">{item.affiliation}</p>
+                <p className="mt-1 text-sm text-muted">{item.location}</p>
+                <p className="mt-4 leading-7 text-muted">{item.description}</p>
               </li>
             ))}
           </ol>
