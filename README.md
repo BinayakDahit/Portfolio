@@ -1,32 +1,111 @@
-# React + TypeScript + Vite
+# Binayak Dahit's Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A responsive personal portfolio website for Binayak Dahit, a junior developer and graphic designer based in Nepalgunj, Nepal. The site introduces Binayak, presents his skills, education, and SanoBazar project, and provides contact links.
 
-Currently, two official plugins are available:
+## Run the website
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+The local development link is:
 
-## React Compiler
+**http://localhost:5173**
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+This is a local-only link. It works while the Vite development server is running on your computer; it is not a public website link. This project has not been deployed yet.
 
-## Expanding the Oxlint configuration
+### Requirements
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+- Node.js (LTS recommended)
+- npm (included with Node.js)
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+### Start it on Windows
+
+Open PowerShell or the VS Code terminal and run:
+
+```powershell
+cd D:\Portfolio
+npm.cmd install
+npm.cmd run dev
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Open **http://localhost:5173** in your browser. Leave the terminal running while you use the site. Press **Ctrl+C** in the terminal to stop it.
+
+In Command Prompt, macOS, or Linux, use `npm` instead of `npm.cmd`.
+
+## Technologies
+
+- **React** builds the page from reusable components.
+- **TypeScript** adds types to the JavaScript code.
+- **Vite** runs the local development server and creates the production build.
+- **Tailwind CSS** styles the components with utility classes.
+- **React Router** connects URLs to the portfolio pages.
+- **HTML and CSS** provide the document structure and global theme styles.
+
+## Pages and routes
+
+| Page | URL |
+| --- | --- |
+| Home | `/` |
+| About | `/about` |
+| Projects | `/projects` |
+| Project details | `/projects/sanobazar` |
+| Skills | `/skills` |
+| Education | `/education` |
+| Contact | `/contact` |
+
+The home page also includes Projects, Skills, Education, and Contact sections. The navigation links scroll to these sections. Experience is not shown because no experience was provided.
+
+## Features
+
+- Responsive navigation with a mobile menu
+- Dark and light themes; the selected theme is saved in browser local storage
+- Project cards generated from the project data file
+- A detail page for each project
+- Email and GitHub contact links
+- Page titles and meta descriptions
+- Keyboard-friendly navigation, visible focus styles, a skip-to-content link, and descriptive profile-photo alternative text
+- Shared layout and reusable TypeScript components
+
+## Update your information
+
+Edit these files to change the portfolio content:
+
+- `src/data/profile.ts` - name, title, location, about text, email, and GitHub username
+- `src/data/projects.ts` - projects shown on the home and Projects pages
+- `src/data/skills.ts` - listed skills
+- `src/data/education.ts` - education entries
+- `src/assets/profile-photo.png` - profile photo used on the home page
+
+Project descriptions should be updated in `src/data/projects.ts` when details are available. The current SanoBazar description is a placeholder because project details have not been provided.
+
+## Project structure
+
+```text
+src/
+  assets/       Images and other static assets
+  components/   Reusable layout and UI components
+  data/         Editable portfolio information
+  pages/        Page components for each route
+  App.tsx       Route definitions
+  index.css     Tailwind import and global theme colors
+  main.tsx      React entry point and router setup
+```
+
+## Build and preview
+
+Create a production build:
+
+```powershell
+npm.cmd run build
+```
+
+Vite writes the production files to `dist/`. Preview that build locally:
+
+```powershell
+npm.cmd run preview
+```
+
+Use the local URL printed by Vite to open the preview.
+
+## Repository
+
+GitHub source code: <https://github.com/BinayakDahit/Portfolio>
+
+There is no public deployment URL yet. After deploying the project, replace the local run link near the top of this README with the deployed website URL.
