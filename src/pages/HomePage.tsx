@@ -143,10 +143,10 @@ function HomePage() {
       >
         <div className="mx-auto max-w-6xl px-6">
           <p className="text-sm font-semibold text-muted">Contact</p>
-          <h2 className="mt-3 max-w-sm text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
-            Let&apos;s work
+          <h2 className="mt-3 max-w-xl text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+            Let&apos;s connect and build
             <br />
-            together.
+            something amazing.
           </h2>
           <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
             I&apos;m looking for an internship where I can learn from an
