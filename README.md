@@ -4,9 +4,9 @@ A responsive personal portfolio website for Binayak Dahit, a junior developer an
 
 ## Run the website
 
-The live portfolio is available at:
+The live portfolio is deployed on Vercel:
 
-**https://portfolio-gamma-two-dc21y9csdy.vercel.app**
+[Open the live portfolio](https://portfolio-gamma-two-dc21y9csdy.vercel.app)
 
 To work on the project locally, use the development link:
 
@@ -118,7 +118,7 @@ Use the local URL printed by Vite to open the preview.
 
 GitHub source code: <https://github.com/BinayakDahit/Portfolio>
 
-The production site is deployed on Vercel: <https://portfolio-gamma-two-dc21y9csdy.vercel.app>
+The production site is deployed on Vercel: [Open the live portfolio](https://portfolio-gamma-two-dc21y9csdy.vercel.app)
 
 ## License
 
