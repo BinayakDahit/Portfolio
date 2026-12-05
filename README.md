@@ -58,7 +58,7 @@ The home page also includes Projects, Skills, Education, and Contact sections. T
 - Dark and light themes; the selected theme is saved in browser local storage
 - Project cards generated from the project data file
 - A detail page for each project
-- Email and GitHub contact links
+- An accessible contact form that opens a pre-filled message in the visitor's email app
 - Page titles and meta descriptions
 - Keyboard-friendly navigation, visible focus styles, a skip-to-content link, and descriptive profile-photo alternative text
 - Shared layout and reusable TypeScript components

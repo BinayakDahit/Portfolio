@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import profilePhoto from '../assets/profile-photo.png'
+import ContactForm from '../components/ContactForm'
 import ProjectCard from '../components/ProjectCard'
 import { education } from '../data/education'
 import { profile } from '../data/profile'
@@ -141,32 +142,18 @@ function HomePage() {
         className="scroll-mt-24 border-t border-line py-20"
       >
         <div className="mx-auto max-w-6xl px-6">
-          <p className="text-sm font-semibold uppercase tracking-wide text-accent">
-            Contact
-          </p>
-          <h2 className="mt-3 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-            Let’s connect.
+          <p className="text-sm font-semibold text-muted">Contact</p>
+          <h2 className="mt-3 max-w-sm text-4xl font-semibold tracking-tight text-foreground sm:text-5xl">
+            Let&apos;s work
+            <br />
+            together.
           </h2>
-          <p className="mt-5 max-w-2xl text-lg leading-8 text-muted">
-            I’m looking for an internship where I can learn from an experienced
-            team and contribute to real projects.
+          <p className="mt-6 max-w-2xl text-lg leading-8 text-muted">
+            I&apos;m looking for an internship where I can learn from an
+            experienced team and contribute to real projects.
           </p>
-          <div className="mt-8 flex flex-wrap gap-4">
-            <a
-              href={`mailto:${profile.email}`}
-              className="rounded-full bg-accent px-6 py-3 text-sm font-semibold text-accent-contrast transition hover:bg-accent-hover focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-              Email me
-            </a>
-            <a
-              href={`https://github.com/${profile.githubUsername}`}
-              target="_blank"
-              rel="noreferrer"
-              className="rounded-full border border-line px-6 py-3 text-sm font-semibold text-foreground transition hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
-            >
-              GitHub
-              <span className="sr-only"> profile (opens in a new tab)</span>
-            </a>
+          <div className="mt-12">
+            <ContactForm />
           </div>
         </div>
       </section>
