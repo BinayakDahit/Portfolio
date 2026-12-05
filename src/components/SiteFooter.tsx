@@ -18,6 +18,7 @@ const footerGroups: FooterGroupProps[] = [
       { label: 'Home', href: '/' },
       { label: 'About', href: '/about' },
       { label: 'Projects', href: '/projects' },
+      { label: 'Graphics', href: '/graphics' },
     ],
   },
   {

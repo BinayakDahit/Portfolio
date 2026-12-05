@@ -21,6 +21,10 @@ const pageMetadata: Record<string, PageMeta> = {
     title: `Projects | ${profile.name}`,
     description: `Explore projects by ${profile.name}, including SanoBazar.`,
   },
+  '/graphics': {
+    title: `Graphic Design | ${profile.name}`,
+    description: `Browse ${profile.name}'s graphic design work, including logos, thumbnails, and social media posts.`,
+  },
   '/skills': {
     title: `Skills & Tools | ${profile.name}`,
     description: `Explore ${profile.name}'s programming languages, frontend technologies, and tools.`,

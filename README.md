@@ -50,6 +50,7 @@ In Command Prompt, macOS, or Linux, use `npm` instead of `npm.cmd`.
 | About | `/about` |
 | Projects | `/projects` |
 | Project details | `/projects/sanobazar` |
+| Graphics | `/graphics` |
 | Skills | `/skills` |
 | Education | `/education` |
 | Contact | `/contact` |
@@ -62,6 +63,7 @@ The home page also includes Projects, Skills, Education, and Contact sections. T
 - Dark and light themes; the selected theme is saved in browser local storage
 - Project cards generated from the project data file
 - A detail page for each project
+- A graphic design gallery grouped by logos, thumbnails, social media posts, and mockups
 - An accessible contact form that opens a pre-filled message in the visitor's email app
 - Page titles and meta descriptions
 - Keyboard-friendly navigation, visible focus styles, a skip-to-content link, and descriptive profile-photo alternative text
@@ -77,6 +79,10 @@ The home page also includes Projects, Skills, Education, and Contact sections. T
 
 [View the Line Follower Robot source code on GitHub](https://github.com/BinayakDahit/LineFollowerRobot)
 
+## Graphic design work
+
+The Graphics page groups the supplied artwork into logos, thumbnails, social media posts, and mockups. Edit `src/data/graphics.ts` to update titles and categories; the image files are in `public/graphics/`.
+
 ## Update your information
 
 Edit these files to change the portfolio content:
@@ -85,6 +91,7 @@ Edit these files to change the portfolio content:
 - `src/data/projects.ts` - projects shown on the home and Projects pages
 - `src/data/skills.ts` - listed skills
 - `src/data/education.ts` - education entries
+- `src/data/graphics.ts` - graphic design gallery titles, categories, and image descriptions
 - `src/assets/profile-photo.png` - profile photo used on the home page
 
 Project descriptions and technology tags are stored in `src/data/projects.ts`.
@@ -128,4 +135,4 @@ The production site is deployed on Vercel: [Open the live portfolio](https://por
 
 The project code and documentation are licensed under the MIT License. See [LICENSE](./LICENSE) for the full text.
 
-The profile photo and other personal images are not covered by the MIT License and are not licensed for reuse.
+The profile photo, graphic design artwork, and other personal images are not covered by the MIT License and are not licensed for reuse.

@@ -10,6 +10,7 @@ type Theme = 'dark' | 'light'
 const navigation = [
   { label: 'About', to: '/about' },
   { label: 'Projects', to: '/projects' },
+  { label: 'Graphics', to: '/graphics' },
   { label: 'Skills', to: '/#skills', section: 'skills' },
   { label: 'Education', to: '/#education', section: 'education' },
   { label: 'Contact', to: '/#contact', section: 'contact' },
