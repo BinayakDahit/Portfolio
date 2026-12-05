@@ -40,6 +40,12 @@ export const graphicCategories: GraphicCategory[] = [
         alt: 'Ethical hacking course thumbnail advertising a CEH lesson',
         aspectRatio: 'video',
       },
+      {
+        title: 'CSIT 5th Semester Important Questions',
+        image: '/graphics/csit-5th-semester-thumbnail.png',
+        alt: 'CSIT/BE fifth-semester video thumbnail about simulation and modeling questions',
+        aspectRatio: 'video',
+      },
     ],
   },
   {
