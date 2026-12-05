@@ -15,4 +15,12 @@ export const projects: Project[] = [
     technologies: ['React', 'JavaScript', 'Vite', 'Tailwind CSS', 'React Router'],
     repositoryUrl: 'https://github.com/BinayakDahit/SanoBazar',
   },
+  {
+    id: 'line-follower-robot',
+    name: 'Line Follower Robot',
+    description:
+      'An Arduino-based line-following robot project with a C++ sketch and hardware diagram.',
+    technologies: ['Arduino', 'C++'],
+    repositoryUrl: 'https://github.com/BinayakDahit/LineFollowerRobot',
+  },
 ]

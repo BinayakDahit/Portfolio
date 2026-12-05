@@ -65,7 +65,7 @@ function HomePage() {
                 Projects
               </p>
               <h2 className="mt-3 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-                A project I’ve worked on.
+                Projects I’ve worked on.
               </h2>
             </div>
             <Link

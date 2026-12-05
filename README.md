@@ -67,11 +67,15 @@ The home page also includes Projects, Skills, Education, and Contact sections. T
 - Keyboard-friendly navigation, visible focus styles, a skip-to-content link, and descriptive profile-photo alternative text
 - Shared layout and reusable TypeScript components
 
-## Featured project
+## Projects
 
 **SanoBazar** is a clothing and accessories storefront. It includes product category browsing, catalog search and filtering, and a shopping cart with quantity controls. Its source project is built with React, JavaScript, Vite, Tailwind CSS, and React Router.
 
 [View the SanoBazar source code on GitHub](https://github.com/BinayakDahit/SanoBazar)
+
+**Line Follower Robot** is an Arduino-based project with a C++ sketch and hardware diagram.
+
+[View the Line Follower Robot source code on GitHub](https://github.com/BinayakDahit/LineFollowerRobot)
 
 ## Update your information
 
